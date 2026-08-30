@@ -1,3 +1,5 @@
+
+
 # AgenticIQA
 
 > **⚠️ 非官方复现** | This is an **unofficial reproduction** of the AgenticIQA paper.
@@ -117,6 +119,7 @@ python run_pipeline.py \
 |------|------|
 | `--input, -i` | 输入 JSONL 文件路径（必需） |
 | `--output, -o` | 输出 JSONL 文件路径（必需） |
+| `--config` | 指定管道配置文件路径（例如 `configs/pipeline.yaml`） |
 | `--resume` | 跳过已处理的样本，从中断处继续 |
 | `--max-samples, -n` | 限制处理的样本数量 |
 | `--max-replan` | 最大重规划迭代次数（默认 2） |
